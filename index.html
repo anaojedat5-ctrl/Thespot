@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Spot es una cafetería y espacio de estudio en Salinas de Hidalgo, San Luis Potosí, creado para trabajar, estudiar y convivir.">
+    <meta name="theme-color" content="#6C3BFF">
+    <meta property="og:title" content="The Spot | Cafetería">
+    <meta property="og:description" content="Your space, your coffee, your moment.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Images/LOGOTIPO.PNG">
+
+    <!-- TIPOGRAFÍAS THE SPOT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Sora:wght@700&display=swap" rel="stylesheet">
+
+    <title>The Spot | Cafetería</title>
+    <link rel="icon" href="Images/LOGOTIPO.PNG" type="image/png">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <a class="saltar-contenido" href="#contenido-principal">Saltar al contenido</a>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <div class="logo">
+            <a href="#inicio" aria-label="Ir al inicio">
+                <img src="Images/LOGOTIPO.PNG" alt="The Spot" width="1536" height="1024">
+            </a>
+        </div>
+
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos y servicios</a>
+            <a href="#tienda">Tienda</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main id="contenido-principal">
+        <!-- SECCIÓN INICIO -->
+        <section class="inicio" id="inicio">
+            <div class="inicio-texto">
+                <h1>Your space, your coffee, your moment.</h1>
+
+                <p>
+                    Bienvenido a The Spot, una cafetería y espacio
+                    de estudio creado para estudiantes y personas
+                    que buscan un lugar cómodo para trabajar,
+                    estudiar, disfrutar un café y convivir.
+                </p>
+
+                <a href="#productos" class="boton">
+                    Conoce nuestros servicios
+                </a>
+            </div>
+
+            <a class="imagen-reservacion imagen-reservacion-inicio" href="#reservacion" aria-label="Reservar un lugar en The Spot">
+                <img src="Images/Local.jpeg" alt="Instalaciones de The Spot. Selecciona para reservar un lugar." width="1311" height="1200" fetchpriority="high">
+            </a>
+        </section>
+
+        <!-- PRODUCTOS Y SERVICIOS -->
+        <section class="productos" id="productos">
+            <h2>Productos y servicios</h2>
+
+            <p>
+                Encuentra todo lo que The Spot tiene para ti.
+            </p>
+
+            <div class="contenedor-tarjetas">
+
+                <!-- TARJETA ESPACIO -->
+                <article class="tarjeta">
+                    <a class="imagen-reservacion" href="#reservacion" aria-label="Reservar un lugar en The Spot">
+                        <img src="Images/Local.jpeg" alt="Instalaciones de The Spot. Selecciona para reservar un lugar." width="1311" height="1200" loading="lazy">
+                    </a>
+
+                    <h3>Nuestro espacio</h3>
+
+                    <p>
+                        Un lugar cómodo y agradable para estudiar,
+                        trabajar, realizar reuniones y convivir.
+                    </p>
+                    <a class="boton boton-tarjeta" href="#reservacion">Reserva tu lugar</a>
+                </article>
+
+                <!-- TARJETA PLAYERAS -->
+                <article class="tarjeta">
+                    <a class="imagen-tienda" href="#tienda" aria-label="Ver mercancía de The Spot">
+                        <img src="Images/Playera.jpeg" alt="Playera con la identidad de The Spot. Selecciona para ver la tienda." width="1254" height="1254" loading="lazy">
+                    </a>
+
+                    <h3>The merch</h3>
+
+                    <p>
+                        Conoce nuestros artículos de marca y lleva
+                        contigo el estilo y la esencia de The Spot.
+                    </p>
+                    <a class="boton boton-tarjeta" href="#tienda">Explorar mercancía</a>
+                </article>
+
+                <!-- TARJETA CAFÉ -->
+                <article class="tarjeta">
+                    <img src="Images/Vaso de cafe.jpeg" alt="Bebida preparada por The Spot" width="1087" height="1447" loading="lazy">
+
+                    <h3>¿Algo para acompañar?</h3>
+
+                    <p>
+                        Disfruta de nuestras bebidas y acompaña
+                        tus momentos de estudio y trabajo.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <!-- TIENDA THE SPOT -->
+        <section class="tienda" id="tienda" aria-labelledby="titulo-tienda">
+            <div class="tienda-intro">
+                <h2 id="titulo-tienda">Lleva The Spot contigo</h2>
+                <p>Artículos para acompañarte dentro y fuera de tu espacio favorito.</p>
+                <p class="aviso-inventario">Catálogo demostrativo: precios y existencias son de muestra y deben confirmarse con la tienda.</p>
+            </div>
+
+            <div class="catalogo-tienda">
+                <article class="producto-tienda">
+                    <img class="producto-imagen" src="Images/Playera.jpeg" alt="Playera de The Spot" width="1254" height="1254" loading="lazy">
+                    <div class="producto-info">
+                        <h3>Playera The Spot</h3>
+                        <p class="producto-precio">$250 MXN</p>
+                        <p class="producto-stock">Stock de muestra: <strong>12 piezas</strong></p>
+                        <a class="boton boton-compra" href="mailto:holathespot@gmail.com?subject=Solicitud%20de%20compra%20-%20The%20Spot&body=Hola%2C%20quiero%20informes%20para%20comprar%20la%20playera%20The%20Spot.%20Por%20favor%2C%20confirmen%20precio%20y%20disponibilidad.">Solicitar compra</a>
+                    </div>
+                </article>
+
+                <article class="producto-tienda">
+                    <img class="producto-imagen" src="Images/Gorra-The-Spot.svg" alt="Gorra morada con el nombre The Spot bordado" width="600" height="460" loading="lazy">
+                    <div class="producto-info">
+                        <h3>Gorra The Spot</h3>
+                        <p class="producto-precio">$220 MXN</p>
+                        <p class="producto-stock">Stock de muestra: <strong>8 piezas</strong></p>
+                        <a class="boton boton-compra" href="mailto:holathespot@gmail.com?subject=Solicitud%20de%20compra%20-%20The%20Spot&body=Hola%2C%20quiero%20informes%20para%20comprar%20la%20gorra%20The%20Spot.%20Por%20favor%2C%20confirmen%20precio%20y%20disponibilidad.">Solicitar compra</a>
+                    </div>
+                </article>
+
+                <article class="producto-tienda">
+                    <img class="producto-imagen" src="Images/Termo-The-Spot.svg" alt="Termo turquesa de The Spot con tapa morada" width="600" height="460" loading="lazy">
+                    <div class="producto-info">
+                        <h3>Termo The Spot</h3>
+                        <p class="producto-precio">$350 MXN</p>
+                        <p class="producto-stock">Stock de muestra: <strong>5 piezas</strong></p>
+                        <a class="boton boton-compra" href="mailto:holathespot@gmail.com?subject=Solicitud%20de%20compra%20-%20The%20Spot&body=Hola%2C%20quiero%20informes%20para%20comprar%20el%20termo%20The%20Spot.%20Por%20favor%2C%20confirmen%20precio%20y%20disponibilidad.">Solicitar compra</a>
+                    </div>
+                </article>
+
+                <article class="producto-tienda">
+                    <img class="producto-imagen" src="Images/Bolsa-The-Spot.svg" alt="Bolsa reutilizable de The Spot en amarillo y morado" width="600" height="460" loading="lazy">
+                    <div class="producto-info">
+                        <h3>Bolsa reutilizable</h3>
+                        <p class="producto-precio">$160 MXN</p>
+                        <p class="producto-stock">Stock de muestra: <strong>10 piezas</strong></p>
+                        <a class="boton boton-compra" href="mailto:holathespot@gmail.com?subject=Solicitud%20de%20compra%20-%20The%20Spot&body=Hola%2C%20quiero%20informes%20para%20comprar%20la%20bolsa%20reutilizable%20The%20Spot.%20Por%20favor%2C%20confirmen%20precio%20y%20disponibilidad.">Solicitar compra</a>
+                    </div>
+                </article>
+            </div>
+            <p class="aviso-compra">Al seleccionar «Solicitar compra» se abrirá tu correo para consultar disponibilidad. El pedido no se realiza ni se paga en línea, y quedará sujeto a confirmación de The Spot.</p>
+        </section>
+
+        <!-- RESERVACIONES -->
+        <section class="reservacion" id="reservacion" aria-labelledby="titulo-reservacion">
+            <div class="reservacion-intro">
+                <h2 id="titulo-reservacion">Reserva tu espacio</h2>
+                <p>Cuéntanos qué tipo de espacio necesitas y cuándo te gustaría visitarnos.</p>
+            </div>
+
+            <form class="formulario-reservacion" id="formulario-reservacion">
+                <div class="campos-reservacion">
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input id="correo" name="correo" type="email" autocomplete="email" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono (opcional)</label>
+                        <input id="telefono" name="telefono" type="tel" autocomplete="tel">
+                    </div>
+
+                    <div class="campo">
+                        <label for="tipo-reserva">Tipo de espacio</label>
+                        <select id="tipo-reserva" name="tipo-reserva" required>
+                            <option value="" selected disabled>Selecciona una opción</option>
+                            <option value="Trabajo individual">Trabajo o estudio individual</option>
+                            <option value="Trabajo grupal">Trabajo o estudio grupal</option>
+                            <option value="Reunión de trabajo">Reunión de trabajo</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="fecha">Fecha</label>
+                        <input id="fecha" name="fecha" type="date" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="hora">Hora de llegada</label>
+                        <input id="hora" name="hora" type="time" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="personas">Número de personas</label>
+                        <input id="personas" name="personas" type="number" min="1" max="50" value="1" required>
+                    </div>
+
+                    <div class="campo campo-completo">
+                        <label for="detalles">Detalles adicionales (opcional)</label>
+                        <textarea id="detalles" name="detalles" rows="4" placeholder="Cuéntanos si necesitas algo especial."></textarea>
+                    </div>
+                </div>
+
+                <button class="boton boton-enviar" type="submit">Enviar solicitud de reservación</button>
+                <p class="aviso-reservacion">Se abrirá tu aplicación de correo con los datos de la solicitud. La reservación quedará pendiente hasta que The Spot confirme disponibilidad.</p>
+                <noscript>
+                    <p class="aviso-reservacion">Para enviar tu solicitud, escríbenos a <a href="mailto:holathespot@gmail.com">holathespot@gmail.com</a>.</p>
+                </noscript>
+            </form>
+        </section>
+
+        <!-- CONCEPTO -->
+        <section class="concepto" aria-labelledby="titulo-concepto">
+            <h2 id="titulo-concepto">Más que una cafetería</h2>
+
+            <p>
+                En The Spot creemos que las mejores ideas surgen
+                en los lugares adecuados. Por eso ofrecemos un
+                espacio donde el café, la creatividad, el estudio
+                y la convivencia se unen.
+                ¡Encuentra tu lugar!
+            </p>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contacto" id="contacto">
+            <h2>Contáctanos</h2>
+
+            <p>
+                ¿Quieres conocer más sobre The Spot?
+                ¡Nos encantará saber de ti!
+            </p>
+
+            <p>
+                <strong>Correo:</strong>
+                <a href="mailto:holathespot@gmail.com">
+                    holathespot@gmail.com
+                </a>
+            </p>
+            <p>
+                <strong>Instagram:</strong>
+                <a href="https://www.instagram.com/whatsurspot/" target="_blank" rel="noopener noreferrer">
+                    @whatsurspot
+                </a>
+            </p>
+
+            <p>
+                <strong>Ubicación:</strong>
+                Salinas de Hidalgo, San Luis Potosí.
+            </p>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>© 2026 The Spot. Aquí pasan cosas.</p>
+    </footer>
+
+    <script>
+        const formularioReservacion = document.querySelector("#formulario-reservacion");
+        const campoFecha = document.querySelector("#fecha");
+        const hoy = new Date();
+        hoy.setMinutes(hoy.getMinutes() - hoy.getTimezoneOffset());
+        campoFecha.min = hoy.toISOString().split("T")[0];
+
+        formularioReservacion.addEventListener("submit", (evento) => {
+            evento.preventDefault();
+
+            const datos = new FormData(formularioReservacion);
+            const detalles = [
+                `Nombre: ${datos.get("nombre")}`,
+                `Correo: ${datos.get("correo")}`,
+                `Teléfono: ${datos.get("telefono") || "No indicado"}`,
+                `Tipo de espacio: ${datos.get("tipo-reserva")}`,
+                `Fecha: ${datos.get("fecha")}`,
+                `Hora: ${datos.get("hora")}`,
+                `Número de personas: ${datos.get("personas")}`,
+                `Detalles adicionales: ${datos.get("detalles") || "Ninguno"}`
+            ].join("\n");
+            const asunto = encodeURIComponent("Solicitud de reservación - The Spot");
+            const cuerpo = encodeURIComponent(detalles);
+
+            window.location.href = `mailto:holathespot@gmail.com?subject=${asunto}&body=${cuerpo}`;
+        });
+    </script>
+</body>
+</html>
