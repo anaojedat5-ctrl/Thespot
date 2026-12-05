@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
+  <title id="title">Bolsa de tela de The Spot</title>
+  <desc id="desc">Ilustración de una bolsa amarilla reutilizable con detalles morados y turquesa.</desc>
+  <rect width="600" height="460" rx="32" fill="#FFE45C"/>
+  <circle cx="485" cy="95" r="39" fill="#6DE3E8"/>
+  <ellipse cx="300" cy="401" rx="158" ry="17" fill="#17151C" opacity=".1"/>
+  <path d="M206 178v-45c0-53 34-88 94-88s94 35 94 88v45" fill="none" stroke="#6C3BFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M174 163h252l-20 219H194z" fill="#F8F7F2" stroke="#6C3BFF" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M194 188h212" stroke="#6DE3E8" stroke-width="12"/>
+  <rect x="219" y="235" width="162" height="72" rx="18" fill="#6C3BFF"/>
+  <text x="300" y="264" text-anchor="middle" fill="#FFE45C" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2">THE</text>
+  <text x="300" y="290" text-anchor="middle" fill="#FFFFFF" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="2">SPOT</text>
+  <path d="M244 332h112" stroke="#FF5C7A" stroke-width="8" stroke-linecap="round"/>
+</svg>

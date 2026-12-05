@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
+  <title id="title">Gorra morada de The Spot</title>
+  <desc id="desc">Ilustración de una gorra morada con el nombre The Spot bordado en amarillo.</desc>
+  <rect width="600" height="460" rx="32" fill="#6DE3E8"/>
+  <circle cx="470" cy="95" r="44" fill="#FFE45C"/>
+  <ellipse cx="300" cy="366" rx="185" ry="20" fill="#17151C" opacity=".12"/>
+  <path d="M142 278c10-112 74-181 166-181s157 69 166 181l-49 37H191z" fill="#6C3BFF"/>
+  <path d="M143 278c-9 13-16 31-16 49 75 34 192 41 297 12 41-11 71-29 89-49-69-30-147-43-227-41-57 1-108 12-143 29z" fill="#5730D6"/>
+  <path d="M143 278c-9 13-16 31-16 49 75 34 192 41 297 12 41-11 71-29 89-49" fill="none" stroke="#4322B5" stroke-width="8"/>
+  <path d="M308 99v125" stroke="#5730D6" stroke-width="5" opacity=".7"/>
+  <path d="M205 176c31-38 70-58 110-61" fill="none" stroke="#8A68FF" stroke-width="7" stroke-linecap="round"/>
+  <rect x="213" y="221" width="176" height="57" rx="16" fill="#FFE45C"/>
+  <text x="301" y="257" text-anchor="middle" fill="#17151C" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="2">THE SPOT</text>
+  <path d="M158 333c77 24 171 29 258 11" fill="none" stroke="#8A68FF" stroke-width="5" stroke-linecap="round"/>
+</svg>
